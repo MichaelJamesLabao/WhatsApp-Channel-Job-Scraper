@@ -33,6 +33,8 @@ Public WhatsApp Channels lack a native API or export mechanism for job listings.
                                                                │         ("Jobs" Tab)         │
                                                                └──────────────────────────────┘
 
+```
+---
 
 Setup & Installation
 1. Configure Google Sheets & Apps Script
@@ -85,4 +87,4 @@ INCLUDE_KEYWORDS: Whitelist of target roles, skills, or domains.
 EXCLUDE_TITLE_KEYWORDS: Blacklist of senior titles or unrelated industries to ignore.
 
 Disclaimer
-This tool is intended for personal job-search organization and runs strictly inside your active browser session. Avoid aggressive automated scrolling or high-frequency requests to comply with platform usage guidelines.                                                               
+This tool is intended for personal job-search organization and runs strictly inside your active browser session. Avoid aggressive automated scrolling or high-frequency requests to comply with platform usage guidelines.                                                
